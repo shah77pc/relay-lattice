@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="900" viewBox="0 0 1380 900" role="img" aria-labelledby="title desc">
+<title id="title">Relay Lattice measured synthetic results</title>
+<desc id="desc">Grouped accuracy bars across six fixed seeds for distributed and concentrated relay endpoints, then artificial sensor outage regime accuracy. Values are descriptive. The baseline gate failed at three of six paired seeds; shuffled-label accuracy stayed above chance; distributed targeted and random masks coincide.</desc>
+<rect width="1380" height="900" fill="#111827"/>
+<text x="54" y="61" font-size="42" font-family="system-ui,sans-serif" fill="#fbbf49" text-anchor="start" font-weight="700">RELAY LATTICE</text>
+<text x="54" y="96" font-size="19" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">Measured synthetic outcomes • deterministic CPU simulation • not biological or market data</text>
+<rect x="54" y="125" width="1272" height="52" rx="5" fill="#26344a"/>
+<text x="72" y="157" font-size="18" font-family="system-ui,sans-serif" fill="#fff1d6" text-anchor="start" font-weight="600">Intact baseline gate: 3/6 paired seeds (requires ≥4)  |  baseline gate failed; no robustness conclusion</text>
+<text x="54" y="223" font-size="22" font-family="system-ui,sans-serif" fill="#ffffff" text-anchor="start" font-weight="700">A  /  Frozen readout — mean held-out balanced accuracy</text>
+<rect x="885" y="208" width="15" height="15" rx="5" fill="#4ed7b7"/>
+<text x="907" y="221" font-size="14" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">Distributed</text>
+<rect x="1036" y="208" width="15" height="15" rx="5" fill="#fbbf49"/>
+<text x="1058" y="221" font-size="14" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">Concentrated</text>
+<text x="54" y="270" font-size="15" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">Intact</text>
+<rect x="236" y="254" width="935.15625" height="10" rx="5" fill="#4ed7b7"/>
+<text x="1179.15625" y="263" font-size="11" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">99.0%</text>
+<rect x="236" y="269" width="831.796875" height="10" rx="5" fill="#fbbf49"/>
+<text x="1075.796875" y="278" font-size="11" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">88.0%</text>
+<text x="54" y="310" font-size="15" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">2 relay cells, targeted</text>
+<rect x="236" y="294" width="930.234375" height="10" rx="5" fill="#4ed7b7"/>
+<text x="1174.234375" y="303" font-size="11" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">98.4%</text>
+<rect x="236" y="309" width="836.71875" height="10" rx="5" fill="#fbbf49"/>
+<text x="1080.71875" y="318" font-size="11" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">88.5%</text>
+<text x="54" y="350" font-size="15" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">2 relay cells, random</text>
+<rect x="236" y="334" width="930.234375" height="10" rx="5" fill="#4ed7b7"/>
+<text x="1174.234375" y="343" font-size="11" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">98.4%</text>
+<rect x="236" y="349" width="817.03125" height="10" rx="5" fill="#fbbf49"/>
+<text x="1061.03125" y="358" font-size="11" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">86.5%</text>
+<text x="54" y="390" font-size="15" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">4 relay cells, targeted</text>
+<rect x="236" y="374" width="915.46875" height="10" rx="5" fill="#4ed7b7"/>
+<text x="1159.46875" y="383" font-size="11" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">96.9%</text>
+<rect x="236" y="389" width="580.78125" height="10" rx="5" fill="#fbbf49"/>
+<text x="824.78125" y="398" font-size="11" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">61.5%</text>
+<text x="54" y="430" font-size="15" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">4 relay cells, random</text>
+<rect x="236" y="414" width="915.46875" height="10" rx="5" fill="#4ed7b7"/>
+<text x="1159.46875" y="423" font-size="11" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">96.9%</text>
+<rect x="236" y="429" width="728.4375" height="10" rx="5" fill="#fbbf49"/>
+<text x="972.4375" y="438" font-size="11" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">77.1%</text>
+<text x="54" y="470" font-size="15" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">6 bridge edges only</text>
+<rect x="236" y="454" width="905.625" height="10" rx="5" fill="#4ed7b7"/>
+<text x="1149.625" y="463" font-size="11" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">95.8%</text>
+<rect x="236" y="469" width="797.34375" height="10" rx="5" fill="#fbbf49"/>
+<text x="1041.34375" y="478" font-size="11" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">84.4%</text>
+<text x="54" y="510" font-size="15" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">No relay</text>
+<rect x="236" y="494" width="472.5" height="10" rx="5" fill="#4ed7b7"/>
+<text x="716.5" y="503" font-size="11" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">50.0%</text>
+<rect x="236" y="509" width="472.5" height="10" rx="5" fill="#fbbf49"/>
+<text x="716.5" y="518" font-size="11" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">50.0%</text>
+<text x="54" y="550" font-size="15" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">Shuffled labels</text>
+<rect x="236" y="534" width="610.3125" height="10" rx="5" fill="#4ed7b7"/>
+<text x="854.3125" y="543" font-size="11" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">64.6%</text>
+<rect x="236" y="549" width="605.390625" height="10" rx="5" fill="#fbbf49"/>
+<text x="849.390625" y="558" font-size="11" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">64.1%</text>
+<line x1="708.5" y1="246" x2="708.5" y2="565" stroke="#93a6b9" stroke-dasharray="5 4"/>
+<text x="708.5" y="586" font-size="13" font-family="system-ui,sans-serif" fill="#9aadc0" text-anchor="middle" font-weight="400">50% chance</text>
+<text x="54" y="613" font-size="15" font-family="system-ui,sans-serif" fill="#fbbf49" text-anchor="start" font-weight="400">Shuffled labels: above 50% chance (64.6% / 64.1%); sanity check inconclusive.</text>
+<text x="54" y="637" font-size="15" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">Distributed targeted/random masks select identical cells at each seed and count.</text>
+<text x="54" y="677" font-size="22" font-family="system-ui,sans-serif" fill="#ffffff" text-anchor="start" font-weight="700">B  /  Scripted FX-style sensor outage — current artificial regime classification</text>
+<rect x="54" y="699" width="294" height="104" rx="5" fill="#1c2d41"/>
+<text x="71" y="727" font-size="15" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">Six channels</text>
+<rect x="71" y="748" width="246" height="14" rx="5" fill="#394b61"/>
+<rect x="71" y="748" width="246" height="14" rx="5" fill="#66b4f8"/>
+<text x="71" y="788" font-size="18" font-family="system-ui,sans-serif" fill="#fff" text-anchor="start" font-weight="700">96/96  •  100.0%</text>
+<rect x="376" y="699" width="294" height="104" rx="5" fill="#1c2d41"/>
+<text x="393" y="727" font-size="15" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">Signal channels absent</text>
+<rect x="393" y="748" width="246" height="14" rx="5" fill="#394b61"/>
+<rect x="393" y="748" width="82.0" height="14" rx="5" fill="#66b4f8"/>
+<text x="393" y="788" font-size="18" font-family="system-ui,sans-serif" fill="#fff" text-anchor="start" font-weight="700">32/96  •  33.3%</text>
+<rect x="698" y="699" width="294" height="104" rx="5" fill="#1c2d41"/>
+<text x="715" y="727" font-size="15" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">Background absent</text>
+<rect x="715" y="748" width="246" height="14" rx="5" fill="#394b61"/>
+<rect x="715" y="748" width="246" height="14" rx="5" fill="#66b4f8"/>
+<text x="715" y="788" font-size="18" font-family="system-ui,sans-serif" fill="#fff" text-anchor="start" font-weight="700">96/96  •  100.0%</text>
+<rect x="1020" y="699" width="294" height="104" rx="5" fill="#1c2d41"/>
+<text x="1037" y="727" font-size="15" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">Random three absent</text>
+<rect x="1037" y="748" width="246" height="14" rx="5" fill="#394b61"/>
+<rect x="1037" y="748" width="158.875" height="14" rx="5" fill="#66b4f8"/>
+<text x="1037" y="788" font-size="18" font-family="system-ui,sans-serif" fill="#fff" text-anchor="start" font-weight="700">62/96  •  64.6%</text>
+<text x="54" y="847" font-size="15" font-family="system-ui,sans-serif" fill="#d8e3ef" text-anchor="start" font-weight="400">No market prices, trading, forecasts, or profit results. Missing channels are zero-imputed; chance is 33.3%.</text>
+</svg>

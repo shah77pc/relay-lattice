@@ -1,0 +1,103 @@
+{
+  "all_seed_mean_interaction": -0.020833333333333332,
+  "all_seed_mean_target_loss_difference": -0.010416666666666666,
+  "gate_passed": 3,
+  "gate_required": 4,
+  "gated_mean_interaction": -0.041666666666666664,
+  "gated_mean_target_loss_difference": 0.041666666666666664,
+  "interpretation": "baseline gate failed; no robustness conclusion",
+  "paired": [
+    {
+      "edge6_loss_difference": -0.1875,
+      "gated": false,
+      "intact_concentrated": 0.6875,
+      "intact_distributed": 1,
+      "seed": 1729,
+      "target_loss_difference": -0.15625,
+      "target_random_interaction": 0.0
+    },
+    {
+      "edge6_loss_difference": 0.03125,
+      "gated": true,
+      "intact_concentrated": 0.96875,
+      "intact_distributed": 0.9375,
+      "seed": 2718,
+      "target_loss_difference": 0.09375,
+      "target_random_interaction": -0.03125
+    },
+    {
+      "edge6_loss_difference": 0.21875,
+      "gated": true,
+      "intact_concentrated": 1,
+      "intact_distributed": 1,
+      "seed": 31415,
+      "target_loss_difference": 0.03125,
+      "target_random_interaction": 0.0
+    },
+    {
+      "edge6_loss_difference": 0.0625,
+      "gated": true,
+      "intact_concentrated": 1,
+      "intact_distributed": 1,
+      "seed": 57721,
+      "target_loss_difference": 0,
+      "target_random_interaction": -0.09375
+    },
+    {
+      "edge6_loss_difference": -0.09375,
+      "gated": false,
+      "intact_concentrated": 0.75,
+      "intact_distributed": 1,
+      "seed": 65537,
+      "target_loss_difference": -0.0625,
+      "target_random_interaction": 0.0625
+    },
+    {
+      "edge6_loss_difference": 0.0,
+      "gated": false,
+      "intact_concentrated": 0.875,
+      "intact_distributed": 1,
+      "seed": 90125,
+      "target_loss_difference": 0.03125,
+      "target_random_interaction": -0.0625
+    }
+  ],
+  "seeds": [
+    1729,
+    2718,
+    31415,
+    57721,
+    65537,
+    90125
+  ],
+  "sensor": [
+    {
+      "accuracy": 1,
+      "chance": 0.3333333333333333,
+      "condition": "intact",
+      "correct": 96,
+      "episodes": 96
+    },
+    {
+      "accuracy": 0.3333333333333333,
+      "chance": 0.3333333333333333,
+      "condition": "signal_out",
+      "correct": 32,
+      "episodes": 96
+    },
+    {
+      "accuracy": 1,
+      "chance": 0.3333333333333333,
+      "condition": "background_out",
+      "correct": 96,
+      "episodes": 96
+    },
+    {
+      "accuracy": 0.6458333333333334,
+      "chance": 0.3333333333333333,
+      "condition": "random_out",
+      "correct": 62,
+      "episodes": 96
+    }
+  ]
+}
