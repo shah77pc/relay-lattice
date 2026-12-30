@@ -8,9 +8,9 @@ A topology and lesion case study in a synthetic 96-cell spiking network. The que
 
 ```mermaid
 flowchart LR
-  A["A · source<br/>18 excitatory, 6 inhibitory"] --> C["C · relay<br/>18 excitatory, 6 inhibitory"]
-  B["B · source<br/>18 excitatory, 6 inhibitory"] --> C
-  C --> D["D · readout<br/>18 excitatory, 6 inhibitory"]
+  A["A · source<br/>18 excitatory, 6 inhibitory"] -->|"18 edges"| C["C · relay<br/>18 excitatory, 6 inhibitory"]
+  B["B · source<br/>18 excitatory, 6 inhibitory"] -->|"18 edges"| C
+  C -->|"18 bridge edges"| D["D · readout<br/>18 excitatory, 6 inhibitory"]
 ```
 
 A and B receive alternative synthetic stimuli. A centroid decoder reads the 18 excitatory spike counts in D. The diagram shows module routes; [the generator](relay_lattice.py) specifies every cell-level recurrent and bridge connection.
@@ -36,7 +36,24 @@ Across all six seeds, the mean targeted-two-cell loss contrast is **−1.04 pp**
 
 Targeted and random silencing use matched cell counts within the two C subgroups. In the distributed graph their masks are **identical by construction** at each seed and cell count, so equal accuracy is not independent corroboration. The six-edge-only control removes six C→D links while leaving cells active; it does not reproduce cell silencing or its recurrent dynamics. Removing all relay bridges gave 50% accuracy in both graphs. One shuffled-label centroid per seed averaged 64.6% distributed and 64.1% concentrated, above binary chance; that sanity check is inconclusive.
 
-The [measured report](results/MEASURED_REPORT.md) retains all seeds, four-cell lesions, edge-only results and activity measures. The original [measured figure](results/measured_results.svg) and [raw output tables](results/) remain available.
+<details>
+<summary>Exact relay perturbations</summary>
+
+- **Two silenced cells:** one C cell from each subgroup (IDs 48–56 and 57–65), selected by bridge degree for targeted lesions or by the fixed random draw for random lesions.
+- **Four silenced cells:** two C cells from each subgroup, selected by the same rules.
+- **Six bridge edges removed:** three C→D edges from each subgroup; no cells are silenced.
+- **No relay:** all 18 C→D edges removed.
+- **Shuffled labels:** one training-label shuffle per seed for the control decoder.
+
+The [condition table](results/neuron_conditions.csv) records the exact cell masks and removed-bridge counts for every seed and topology.
+
+</details>
+
+The [measured report](results/MEASURED_REPORT.md) retains all seeds, four-cell lesions, edge-only results and activity measures.
+
+![Measured synthetic results: the intact baseline gate passed 3 of 6 paired seeds, below the required 4; shuffled-label accuracy remained above chance; a separate panel shows artificial sensor-outage accuracy](results/measured_results.png)
+
+[View the measured SVG](results/measured_results.svg) and [raw output tables](results/).
 
 ## Reproduce
 
