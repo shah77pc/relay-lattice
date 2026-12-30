@@ -36,8 +36,7 @@ Across all six seeds, the mean targeted-two-cell loss contrast is **−1.04 pp**
 
 Targeted and random silencing use matched cell counts within the two C subgroups. In the distributed graph their masks are **identical by construction** at each seed and cell count, so equal accuracy is not independent corroboration. The six-edge-only control removes six C→D links while leaving cells active; it does not reproduce cell silencing or its recurrent dynamics. Removing all relay bridges gave 50% accuracy in both graphs. One shuffled-label centroid per seed averaged 64.6% distributed and 64.1% concentrated, above binary chance; that sanity check is inconclusive.
 
-<details>
-<summary>Exact relay perturbations</summary>
+### Exact relay perturbations
 
 - **Two silenced cells:** one C cell from each subgroup (IDs 48–56 and 57–65), selected by bridge degree for targeted lesions or by the fixed random draw for random lesions.
 - **Four silenced cells:** two C cells from each subgroup, selected by the same rules.
@@ -47,7 +46,6 @@ Targeted and random silencing use matched cell counts within the two C subgroups
 
 The [condition table](results/neuron_conditions.csv) records the exact cell masks and removed-bridge counts for every seed and topology.
 
-</details>
 
 The [measured report](results/MEASURED_REPORT.md) retains all seeds, four-cell lesions, edge-only results and activity measures.
 
