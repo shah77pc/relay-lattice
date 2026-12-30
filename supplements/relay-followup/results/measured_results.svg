@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="940" viewBox="0 0 1450 940" role="img" aria-labelledby="title desc">
+<title id="title">Relay Lattice matched pilot measured results</title>
+<desc id="desc">Pilot match counts by width, held-out accuracy grouped by topology, and the separate artificial sensor outage demonstration. Labels show actual gate results.</desc>
+<rect width="1450" height="940" fill="#111827"/>
+<text x="52" y="58" font-size="38" font-family="system-ui,sans-serif" fill="#fbbf49" font-weight="750">RELAY LATTICE / MATCHED RELAY PILOT</text>
+<text x="52" y="94" font-size="20" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">Measured secondary synthetic redesign • independent pilot and held-out seed banks</text>
+<rect x="52" y="126" width="1346" height="56" rx="5" fill="#25384d"/>
+<text x="68" y="160" font-size="20" font-family="system-ui,sans-serif" fill="#fff1d6" font-weight="700">Selected width 4  |  Pilot PASS  |  Held matched 6/8 (requires 6)  |  Feasibility met</text>
+<text x="52" y="223" font-size="22" font-family="system-ui,sans-serif" fill="#fff" font-weight="700">A  /  Intact pilot match count (out of four seeds)</text>
+<rect x="52" y="244" width="312" height="89" rx="5" fill="#22334a"/>
+<text x="67" y="274" font-size="18" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">Width 3</text>
+<rect x="67" y="291" width="210" height="12" rx="5" fill="#3e4e63"/>
+<rect x="67" y="291" width="105.0" height="12" rx="5" fill="#89a7c7"/>
+<text x="287" y="304" font-size="20" font-family="system-ui,sans-serif" fill="#fff" font-weight="700">2/4</text>
+<rect x="388" y="244" width="312" height="89" rx="5" fill="#22334a"/>
+<text x="403" y="274" font-size="18" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">Width 4</text>
+<rect x="403" y="291" width="210" height="12" rx="5" fill="#3e4e63"/>
+<rect x="403" y="291" width="157.5" height="12" rx="5" fill="#4ed7b7"/>
+<text x="623" y="304" font-size="20" font-family="system-ui,sans-serif" fill="#fff" font-weight="700">3/4</text>
+<rect x="724" y="244" width="312" height="89" rx="5" fill="#22334a"/>
+<text x="739" y="274" font-size="18" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">Width 5</text>
+<rect x="739" y="291" width="210" height="12" rx="5" fill="#3e4e63"/>
+<rect x="739" y="291" width="157.5" height="12" rx="5" fill="#89a7c7"/>
+<text x="959" y="304" font-size="20" font-family="system-ui,sans-serif" fill="#fff" font-weight="700">3/4</text>
+<rect x="1060" y="244" width="312" height="89" rx="5" fill="#22334a"/>
+<text x="1075" y="274" font-size="18" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">Width 6</text>
+<rect x="1075" y="291" width="210" height="12" rx="5" fill="#3e4e63"/>
+<rect x="1075" y="291" width="210.0" height="12" rx="5" fill="#89a7c7"/>
+<text x="1295" y="304" font-size="20" font-family="system-ui,sans-serif" fill="#fff" font-weight="700">4/4</text>
+<text x="52" y="379" font-size="22" font-family="system-ui,sans-serif" fill="#fff" font-weight="700">B  /  All eight held-out seeds — balanced accuracy</text>
+<rect x="940" y="363" width="15" height="15" rx="5" fill="#4ed7b7"/>
+<text x="964" y="378" font-size="14" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">Distributed</text>
+<rect x="1080" y="363" width="15" height="15" rx="5" fill="#fbbf49"/>
+<text x="1104" y="378" font-size="14" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">Concentrated</text>
+<text x="52" y="424" font-size="17" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">intact</text>
+<rect x="225" y="403" width="1045.8984375" height="11" rx="5" fill="#4ed7b7"/>
+<text x="1278.8984375" y="414" font-size="12" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">99.6%</text>
+<rect x="225" y="418" width="980.2734375" height="11" rx="5" fill="#fbbf49"/>
+<text x="1213.2734375" y="429" font-size="12" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">93.4%</text>
+<text x="52" y="465" font-size="17" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">target2</text>
+<rect x="225" y="444" width="1033.59375" height="11" rx="5" fill="#4ed7b7"/>
+<text x="1266.59375" y="455" font-size="12" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">98.4%</text>
+<rect x="225" y="459" width="857.2265625" height="11" rx="5" fill="#fbbf49"/>
+<text x="1090.2265625" y="470" font-size="12" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">81.6%</text>
+<text x="52" y="506" font-size="17" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">random2</text>
+<rect x="225" y="485" width="1033.59375" height="11" rx="5" fill="#4ed7b7"/>
+<text x="1266.59375" y="496" font-size="12" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">98.4%</text>
+<rect x="225" y="500" width="918.75" height="11" rx="5" fill="#fbbf49"/>
+<text x="1151.75" y="511" font-size="12" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">87.5%</text>
+<text x="52" y="547" font-size="17" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">target4</text>
+<rect x="225" y="526" width="1017.1875" height="11" rx="5" fill="#4ed7b7"/>
+<text x="1250.1875" y="537" font-size="12" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">96.9%</text>
+<rect x="225" y="541" width="639.84375" height="11" rx="5" fill="#fbbf49"/>
+<text x="872.84375" y="552" font-size="12" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">60.9%</text>
+<text x="52" y="588" font-size="17" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">random4</text>
+<rect x="225" y="567" width="1017.1875" height="11" rx="5" fill="#4ed7b7"/>
+<text x="1250.1875" y="578" font-size="12" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">96.9%</text>
+<rect x="225" y="582" width="832.6171875" height="11" rx="5" fill="#fbbf49"/>
+<text x="1065.6171875" y="593" font-size="12" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">79.3%</text>
+<text x="52" y="629" font-size="17" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">edge6</text>
+<rect x="225" y="608" width="1000.78125" height="11" rx="5" fill="#4ed7b7"/>
+<text x="1233.78125" y="619" font-size="12" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">95.3%</text>
+<rect x="225" y="623" width="890.0390625" height="11" rx="5" fill="#fbbf49"/>
+<text x="1123.0390625" y="634" font-size="12" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">84.8%</text>
+<text x="52" y="670" font-size="17" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">no_relay</text>
+<rect x="225" y="649" width="525.0" height="11" rx="5" fill="#4ed7b7"/>
+<text x="758.0" y="660" font-size="12" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">50.0%</text>
+<rect x="225" y="664" width="525.0" height="11" rx="5" fill="#fbbf49"/>
+<text x="758.0" y="675" font-size="12" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">50.0%</text>
+<line x1="750.0" y1="400" x2="750.0" y2="684" stroke="#9aadc0" stroke-dasharray="5 5"/>
+<text x="758.0" y="709" font-size="14" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">50% chance</text>
+<text x="52" y="751" font-size="22" font-family="system-ui,sans-serif" fill="#fff" font-weight="700">C  /  Separate artificial FX-style sensor outage</text>
+<rect x="52" y="774" width="312" height="104" rx="5" fill="#22334a"/>
+<text x="66" y="804" font-size="16" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">intact</text>
+<rect x="66" y="825" width="250" height="13" rx="5" fill="#394b61"/>
+<rect x="66" y="825" width="250" height="13" rx="5" fill="#66b4f8"/>
+<text x="66" y="864" font-size="19" font-family="system-ui,sans-serif" fill="#fff" font-weight="700">96/96 • 100.0%</text>
+<rect x="388" y="774" width="312" height="104" rx="5" fill="#22334a"/>
+<text x="402" y="804" font-size="16" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">signal out</text>
+<rect x="402" y="825" width="250" height="13" rx="5" fill="#394b61"/>
+<rect x="402" y="825" width="83.33333333333333" height="13" rx="5" fill="#66b4f8"/>
+<text x="402" y="864" font-size="19" font-family="system-ui,sans-serif" fill="#fff" font-weight="700">32/96 • 33.3%</text>
+<rect x="724" y="774" width="312" height="104" rx="5" fill="#22334a"/>
+<text x="738" y="804" font-size="16" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">background out</text>
+<rect x="738" y="825" width="250" height="13" rx="5" fill="#394b61"/>
+<rect x="738" y="825" width="250" height="13" rx="5" fill="#66b4f8"/>
+<text x="738" y="864" font-size="19" font-family="system-ui,sans-serif" fill="#fff" font-weight="700">96/96 • 100.0%</text>
+<rect x="1060" y="774" width="312" height="104" rx="5" fill="#22334a"/>
+<text x="1074" y="804" font-size="16" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">random out</text>
+<rect x="1074" y="825" width="250" height="13" rx="5" fill="#394b61"/>
+<rect x="1074" y="825" width="161.45833333333334" height="13" rx="5" fill="#66b4f8"/>
+<text x="1074" y="864" font-size="19" font-family="system-ui,sans-serif" fill="#fff" font-weight="700">62/96 • 64.6%</text>
+<text x="52" y="916" font-size="15" font-family="system-ui,sans-serif" fill="#d5e4ef" font-weight="400">Scripted data only • No market prices or trade outcomes • Detailed label-shuffle and gate limitations in the report</text>
+</svg>

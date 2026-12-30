@@ -1,0 +1,170 @@
+{
+  "all_mean_interaction": 0.05859375,
+  "all_mean_target": 0.10546875,
+  "gate_passed": 6,
+  "gate_required": 6,
+  "heldout_seeds": [
+    10037,
+    12011,
+    14009,
+    16001,
+    18013,
+    20011,
+    22003,
+    24001
+  ],
+  "matched_cohort": true,
+  "matched_mean_interaction": 0.036458333333333336,
+  "matched_mean_target": 0.11979166666666667,
+  "pairs": [
+    {
+      "concentrated_accuracy": 0.875,
+      "distributed_accuracy": 1,
+      "edge6_loss_difference": 0.21875,
+      "gate": false,
+      "seed": 10037,
+      "target_loss_difference": -0.03125,
+      "target_random_interaction": 0.0625
+    },
+    {
+      "concentrated_accuracy": 0.96875,
+      "distributed_accuracy": 1,
+      "edge6_loss_difference": 0.0625,
+      "gate": true,
+      "seed": 12011,
+      "target_loss_difference": 0.21875,
+      "target_random_interaction": 0.0
+    },
+    {
+      "concentrated_accuracy": 0.875,
+      "distributed_accuracy": 1,
+      "edge6_loss_difference": -0.0625,
+      "gate": false,
+      "seed": 14009,
+      "target_loss_difference": 0.15625,
+      "target_random_interaction": 0.1875
+    },
+    {
+      "concentrated_accuracy": 1,
+      "distributed_accuracy": 0.96875,
+      "edge6_loss_difference": 0.03125,
+      "gate": true,
+      "seed": 16001,
+      "target_loss_difference": 0.15625,
+      "target_random_interaction": 0.09375
+    },
+    {
+      "concentrated_accuracy": 0.90625,
+      "distributed_accuracy": 1,
+      "edge6_loss_difference": 0.0,
+      "gate": true,
+      "seed": 18013,
+      "target_loss_difference": 0.09375,
+      "target_random_interaction": 0.09375
+    },
+    {
+      "concentrated_accuracy": 0.9375,
+      "distributed_accuracy": 1,
+      "edge6_loss_difference": 0.09375,
+      "gate": true,
+      "seed": 20011,
+      "target_loss_difference": 0.21875,
+      "target_random_interaction": -0.03125
+    },
+    {
+      "concentrated_accuracy": 1,
+      "distributed_accuracy": 1,
+      "edge6_loss_difference": 0.0,
+      "gate": true,
+      "seed": 22003,
+      "target_loss_difference": 0.125,
+      "target_random_interaction": 0.09375
+    },
+    {
+      "concentrated_accuracy": 0.90625,
+      "distributed_accuracy": 1,
+      "edge6_loss_difference": 0.0,
+      "gate": true,
+      "seed": 24001,
+      "target_loss_difference": -0.09375,
+      "target_random_interaction": -0.03125
+    }
+  ],
+  "selection": {
+    "heldout_seeds": [
+      10037,
+      12011,
+      14009,
+      16001,
+      18013,
+      20011,
+      22003,
+      24001
+    ],
+    "pilot_counts": {
+      "3": 2,
+      "4": 3,
+      "5": 3,
+      "6": 4
+    },
+    "pilot_gate_passed": true,
+    "pilot_min": 3,
+    "pilot_seeds": [
+      1259,
+      2027,
+      4211,
+      7919
+    ],
+    "pilot_table_sha256": "057022f46986b564892e54d4312ba20a58889618c64a1393f54c74f45dd068f6",
+    "protocol_sha256": "f8f3c1d97e7ea7b6d34f779d88c8087e442a372caf424c86fc0a685a76b42ef8",
+    "rule": "strongest concentration with >=3/4 pilot intact pairs matched; width6 exploratory fallback",
+    "selected_width": 4,
+    "source_sha256": "0713b62ad92663f3f7bf3d0f49cc16cf1a4f4d3031578ec496cdf6e4f239acbc"
+  },
+  "sensor": [
+    {
+      "accuracy": 1,
+      "chance": 0.3333333333333333,
+      "condition": "intact",
+      "correct": 96,
+      "episodes": 96
+    },
+    {
+      "accuracy": 0.3333333333333333,
+      "chance": 0.3333333333333333,
+      "condition": "signal_out",
+      "correct": 32,
+      "episodes": 96
+    },
+    {
+      "accuracy": 1,
+      "chance": 0.3333333333333333,
+      "condition": "background_out",
+      "correct": 96,
+      "episodes": 96
+    },
+    {
+      "accuracy": 0.6458333333333334,
+      "chance": 0.3333333333333333,
+      "condition": "random_out",
+      "correct": 62,
+      "episodes": 96
+    }
+  ],
+  "shuffle": {
+    "concentrated": {
+      "above_chance": 120,
+      "maximum": 1,
+      "mean": 0.4912109375,
+      "minimum": 0,
+      "n": 256
+    },
+    "distributed": {
+      "above_chance": 135,
+      "maximum": 1,
+      "mean": 0.524169921875,
+      "minimum": 0,
+      "n": 256
+    }
+  }
+}

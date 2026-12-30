@@ -1,0 +1,31 @@
+{
+  "heldout_seeds": [
+    10037,
+    12011,
+    14009,
+    16001,
+    18013,
+    20011,
+    22003,
+    24001
+  ],
+  "pilot_counts": {
+    "3": 2,
+    "4": 3,
+    "5": 3,
+    "6": 4
+  },
+  "pilot_gate_passed": true,
+  "pilot_min": 3,
+  "pilot_seeds": [
+    1259,
+    2027,
+    4211,
+    7919
+  ],
+  "pilot_table_sha256": "057022f46986b564892e54d4312ba20a58889618c64a1393f54c74f45dd068f6",
+  "protocol_sha256": "f8f3c1d97e7ea7b6d34f779d88c8087e442a372caf424c86fc0a685a76b42ef8",
+  "rule": "strongest concentration with >=3/4 pilot intact pairs matched; width6 exploratory fallback",
+  "selected_width": 4,
+  "source_sha256": "0713b62ad92663f3f7bf3d0f49cc16cf1a4f4d3031578ec496cdf6e4f239acbc"
+}
