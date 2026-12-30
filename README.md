@@ -1,14 +1,46 @@
 # Relay Lattice
 
-I developed an exploratory computational experiment to ask whether spreading inter-module relay connections across more neurons preserves stimulus identity during acute synthetic silencing. A separate synthetic sensor-outage example illustrates a frozen classifier under missing channels in an FX-style event feed (not actual market data or a trading system).
+A topology and lesion case study in a synthetic 96-cell spiking network. The question is whether concentrating relay bridges onto fewer neurons changes stimulus classification when relay cells are silenced.
 
-## What is measured
+**First-run finding:** the prespecified intact-accuracy gate passed in **3 of 6** paired seeds; it required 4. This run does not establish that distributed relay endpoints preserve stimulus identity better. The [calibrated followup](supplements/relay-followup/README.md) is a separate study with its own protocol and results.
 
-The 96-cell discrete LIF network has two source modules, a relay, and a readout. Each module contains 18 excitatory and six inhibitory cells. The distributed comparator gives each relay excitatory cell one bridge edge; the concentrated alternative uses constrained target swaps to give six relay cells three bridges each. The signed in/out-degree of every neuron, module-to-module edge counts and edge weights are preserved. No neuronal plasticity, retraining after a lesion, or externally sourced data is used.
+## Follow the signal
 
-A centroid decoder reads D's 18 excitatory spike counts. It is trained only on intact synthetic training episodes and frozen for each test condition. Targeted and random silencing select matched cell counts and one/two cells per C subgroup. In the distributed topology every relay cell has the same bridge degree, so the fixed seed gives targeted and random conditions identical masks at each cell count; their equal accuracies are not independent evidence. An equal-six-bridge-edge control removes six C→D edges without silencing any cell, so recurrent activity differs from cell silencing. No-relay and shuffled-label conditions are deliberate controls. All six fixed seeds and conditions are retained, including unsuccessful feasibility gates.
+```mermaid
+flowchart LR
+  A["A · source<br/>18 excitatory, 6 inhibitory"] --> C["C · relay<br/>18 excitatory, 6 inhibitory"]
+  B["B · source<br/>18 excitatory, 6 inhibitory"] --> C
+  C --> D["D · readout<br/>18 excitatory, 6 inhibitory"]
+```
 
-## Run (Python 3, standard library only)
+A and B receive alternative synthetic stimuli. A centroid decoder reads the 18 excitatory spike counts in D. The diagram shows module routes; [the generator](relay_lattice.py) specifies every cell-level recurrent and bridge connection.
+
+The distributed graph assigns one C→D bridge to each of C's 18 excitatory cells. Constrained swaps concentrate those same 18 bridges on six C cells, three apiece. They preserve each neuron's **total signed in-degree and out-degree**, module-to-module edge counts, and edge weights. They deliberately change individual C→D bridge degrees. The distributed base graph stays fixed across seeds; concentrated allocations, trial noise and masks vary.
+
+## Six paired lesions
+
+The decoder is trained on intact synthetic episodes and frozen for every held-out condition. The gate requires both intact accuracies to reach 70% and their gap to be at most 10 percentage points. The plotted contrast is concentrated minus distributed **intact-to-targeted-two-cell accuracy loss**, in percentage points; positive favors the distributed graph. Each point is one fixed paired seed, not an independent biological network.
+
+| Seed | Intact distributed | Intact concentrated | Gate | Paired loss contrast |
+|---:|---:|---:|:---:|---:|
+| 1729 | 100.0% | 68.8% | **Fail** | −15.6 pp |
+| 2718 | 93.8% | 96.9% | Pass | +9.4 pp |
+| 31415 | 100.0% | 100.0% | Pass | +3.1 pp |
+| 57721 | 100.0% | 100.0% | Pass | 0.0 pp |
+| 65537 | 100.0% | 75.0% | **Fail** | −6.2 pp |
+| 90125 | 100.0% | 87.5% | **Fail** | +3.1 pp |
+
+Across all six seeds, the mean targeted-two-cell loss contrast is **−1.04 pp** and the targeted-minus-random loss interaction is **−2.08 pp**. These are descriptive effects, without inferential intervals or p-values. No seed, baseline threshold or parameter was changed after the outcomes.
+
+## What each control can tell us
+
+Targeted and random silencing use matched cell counts within the two C subgroups. In the distributed graph their masks are **identical by construction** at each seed and cell count, so equal accuracy is not independent corroboration. The six-edge-only control removes six C→D links while leaving cells active; it does not reproduce cell silencing or its recurrent dynamics. Removing all relay bridges gave 50% accuracy in both graphs. One shuffled-label centroid per seed averaged 64.6% distributed and 64.1% concentrated, above binary chance; that sanity check is inconclusive.
+
+The [measured report](results/MEASURED_REPORT.md) retains all seeds, four-cell lesions, edge-only results and activity measures. The original [measured figure](results/measured_results.svg) and [raw output tables](results/) remain available.
+
+## Reproduce
+
+Python 3 and its standard library suffice:
 
 ```sh
 python -B -m unittest -v
@@ -16,32 +48,8 @@ python -B relay_lattice.py --out results
 python -B report.py results
 ```
 
-No install, API key, GPU, market feed or network connection is needed. All event feeds and fixtures are produced from fixed local random seeds. Do not run the demonstrator against real customer, medical or market data.
+Five unit tests passed in the recorded first run. The output audit reconciled condition counts with predictions: 96 neuron conditions, 3,072 held-out neuron episodes, 216 bridge-endpoint rows and 384 synthetic sensor episodes. The [pre-outcome protocol](PROTOCOL.md) fixes seeds, gate and comparisons. [Provenance and research sources](PROVENANCE.md) record how the project was made; the code and generated data carry the [MIT License](LICENSE).
 
-[Protocol](PROTOCOL.md) was written before the first synthetic experiment. [Measured report](results/MEASURED_REPORT.md) and [measured SVG](results/measured_results.svg) derive from the recorded output rather than a mock-up.
+## Separate sensor-outage illustration
 
-![Measured synthetic results: baseline gate failed at 3 of 6 paired seeds; shuffled-label accuracy remained above chance; distributed targeted and random masks coincide](results/measured_results.png)
-
-[View the measured SVG](results/measured_results.svg).
-
-## Actual first run
-
-Five standard-library unit tests passed in the private cloud environment. The tests check graph invariants at every seed, deterministic swaps, matched mask/edge counts, a no-relay example, centroid and metric arithmetic, and sensor determinism. The output audit reconciled the predictions with every condition's stated correct count, verified 96 neuron conditions, 3,072 neuron held-out episode rows, 216 bridge endpoint rows, 384 synthetic sensor episode rows, and parsed the chart SVG.
-
-The preregistered intact feasibility gate required four of six paired seeds to meet both baseline thresholds. Only **three of six passed**. Thus the pilot does **not** establish that distributed relay endpoints preserve stimulus identity better. Across all seeds the two-cell targeted-loss contrast was -1.04 percentage points and the targeted-minus-random interaction was -2.08 points (positive would favor distributed). The no-relay control was 50% in both topologies. The finite shuffled-label mean remained above chance (64.6% distributed, 64.1% concentrated), a further limitation of this one-shuffle-per-seed sanity check, not a control success. No seed, parameter or baseline threshold was changed after seeing the results. Results and all gate failures remain in the report.
-
-For the unrelated sensor-outage example, 96 held-out episodes were generated from the fixed artificial regime generator. Intact 96/96; signal-bearing channels absent 32/96 (balanced chance); background-only absent 96/96; random three channels absent 62/96. These numbers measure classification of a known synthetic contemporaneous regime, not forecasting, real FX behavior, trade returns, or real-world resilience. The three signal channels are deliberately informative by construction.
-
-## What is included
-
-- `relay_lattice.py`: graph construction, invariant-preserving swaps, discrete LIF trial simulation, fixed centroid readout, all perturbations, separately scripted artificial sensor example and output writer.
-- `test_relay_lattice.py`: five synthetic checks.
-- `report.py`: actual CSV/JSON to SVG and Markdown report.
-- `PROTOCOL.md`: pre-outcome plan and related research.
-- `results/`: raw per-episode predictions/features/spike counts, condition counts and metrics, bridge endpoint counts, complete paired summary, actual measured chart/report.
-
-## Limits
-
-The distributed base graph is fixed across seeds; only concentrated endpoint allocation and trial/mask randomness vary. Simulations use abstract normalized LIF quantities, not measured time, voltage or biological recordings. This is not a clinical model, benchmark of biological robustness, independent replication or proof of novelty. No financial research, live quotes, broker interface, trade execution, or investment claim is present.
-
-The code and generated data are released under the [MIT License](LICENSE). [Source and research notes](PROVENANCE.md) document how the project was made and the role of cited work.
+A frozen classifier labels a **current scripted regime** from six synthetic event channels. Three channels contain signal by construction. Across 96 held-out episodes, it classified 96 correctly with all channels, 32 when the three signal channels were absent, 96 when background-only channels were absent, and 62 when three random channels were absent. Balanced chance is 32/96. This example measures neither forecasting nor market or trade performance.
